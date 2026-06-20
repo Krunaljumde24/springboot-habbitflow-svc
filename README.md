@@ -1,7 +1,4 @@
-# springboot-habbitflow-svc
-
-
-# HabitFlow Backend
+# HabitFlow Backend - springboot-habbitflow-svc
 
 ## Overview
 
